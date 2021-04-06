@@ -1,4 +1,4 @@
-The goal of this page is to quickly understand how to use JSON:API
+The goal of this page is to quickly understand how to use [JSON:API](https://jsonapi.org/)
 
 * HTTP Methods
   * GET
