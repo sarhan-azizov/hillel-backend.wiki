@@ -1,1 +1,1 @@
-Welcome to the hillel-backend wiki!
+* [JSON:API Design Guidelines](https://github.com/sarhan-azizov/hillel-backend/wiki/JSON:API-Design-Guidelines)
