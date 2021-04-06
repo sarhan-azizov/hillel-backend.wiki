@@ -1,3 +1,5 @@
+The goal of this page is to quickly understand how to use JSON:API
+
 * HTTP Methods
   * GET
   * POST
